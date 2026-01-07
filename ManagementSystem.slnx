@@ -1,0 +1,23 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/ManagementSystem.Domain/ManagementSystem.Domain.csproj" />
+        <Project Path="src/ManagementSystem.Application/ManagementSystem.Application.csproj" />
+        <Project Path="src/ManagementSystem.EntityFrameworkCore/ManagementSystem.EntityFrameworkCore.csproj" />
+        <Project Path="src/ManagementSystem.Domain.Shared/ManagementSystem.Domain.Shared.csproj" />
+        <Project Path="src/ManagementSystem.Application.Contracts/ManagementSystem.Application.Contracts.csproj" />
+        <Project Path="src/ManagementSystem.HttpApi/ManagementSystem.HttpApi.csproj" />
+        <Project Path="src/ManagementSystem.HttpApi.Client/ManagementSystem.HttpApi.Client.csproj" />
+        <Project Path="src/ManagementSystem.DbMigrator/ManagementSystem.DbMigrator.csproj" />
+        <Project Path="src/ManagementSystem.HttpApi.Host/ManagementSystem.HttpApi.Host.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/ManagementSystem.Application.Tests/ManagementSystem.Application.Tests.csproj" />
+        <Project Path="test/ManagementSystem.EntityFrameworkCore.Tests/ManagementSystem.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/ManagementSystem.TestBase/ManagementSystem.TestBase.csproj" />
+        <Project Path="test/ManagementSystem.Domain.Tests/ManagementSystem.Domain.Tests.csproj" />
+        <Project Path="test/ManagementSystem.HttpApi.Client.ConsoleTestApp/ManagementSystem.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>
